@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bgyt3vcycw8ha"]
+
+[ext_resource type="PackedScene" uid="uid://bmegbftgbijaq" path="res://themes/dropper.tscn" id="1_xnrv1"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_i2r1u"]
+
+[node name="Manager" type="Node2D" unique_id=1817748329]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=749097476]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=605641522]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6901961, 0.39215687, 1, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=700278009]
+position = Vector2(576, 324)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1786524758]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=856742255]
+position = Vector2(0, 649.5)
+shape = SubResource("WorldBoundaryShape2D_i2r1u")
+
+[node name="Dropper" parent="." unique_id=636115638 instance=ExtResource("1_xnrv1")]
