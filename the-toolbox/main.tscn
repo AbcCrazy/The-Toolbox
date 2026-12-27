@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://e8oq1v4e0xli"]
+
+[ext_resource type="Theme" uid="uid://f4w5okjcutjn" path="res://themes/main_theme.tres" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://6vspc3r6p5em" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Manager" type="Control" unique_id=134343469]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_0xm2m")
+script = ExtResource("1_ig7tw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=538247515]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6901961, 0.39215687, 1, 1)
+
+[node name="WhyMightYouBeHereRightNowLabel" type="Label" parent="." unique_id=34274429]
+visible = false
+layout_mode = 0
+offset_left = 221.0
+offset_right = 931.0
+offset_bottom = 108.0
+text = "Why Might You Be Here Right Now?"
+horizontal_alignment = 1
+resize_font_to_fit = true
+
+[node name="ReasonButtons" type="VBoxContainer" parent="." unique_id=160276059]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -161.0
+offset_top = -124.0
+offset_right = 161.0
+offset_bottom = 124.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PainButton" type="Button" parent="ReasonButtons" unique_id=113728793]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Pain"
+
+[node name="DestressButton" type="Button" parent="ReasonButtons" unique_id=400926842]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "De-stress"
+
+[node name="HelpButton" type="Button" parent="ReasonButtons" unique_id=1718275143]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Help"
+
+[node name="OtherButton" type="Button" parent="ReasonButtons" unique_id=1499267665]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Other"
+
+[node name="CheckBox" type="CheckBox" parent="." unique_id=485946813]
+layout_mode = 0
+offset_right = 26.0
+offset_bottom = 26.0
+text = "Record"
